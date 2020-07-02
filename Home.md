@@ -1,6 +1,6 @@
 ## Welcome to the MinecraftServermanager wiki!
 
-### This page will be edited soon
+### This page will be updated when something changes
 
 ## Pages
 
